@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>آل حسن للعقارات — مصر | نبني أحلامك ونصنع مستقبلك</title>
+  <meta name="description" content="مجموعة آل حسن العقارية — الرائدة في تطوير وتسويق العقارات الفاخرة في مصر منذ أكثر من ٢٥ عامًا">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div class="cursor"></div>
+<div class="cursor-follower"></div>
+
+<button id="scrollTop" aria-label="العودة للأعلى">↑</button>
+
+<nav id="navbar" role="navigation">
+  <div class="nav-inner">
+
+    <a href="#hero" class="logo">
+      <div class="logo-emblem">آح</div>
+      <div class="logo-words">
+        <div class="main">آل حسن</div>
+        <div class="sub">للعقارات</div>
+      </div>
+    </a>
+
+    <ul class="nav-menu">
+      <li><a href="#hero" class="active">الرئيسية</a></li>
+      <li><a href="#about">من نحن</a></li>
+      <li><a href="#previous-works">أعمالنا السابقة</a></li>
+      <li><a href="#current-projects">مشاريعنا الحالية</a></li>
+      <li><a href="#contact">تواصل معنا</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <a href="#contact" class="btn-ghost" style="padding:10px 22px;font-size:13px">تواصل معنا</a>
+      <a href="#contact" class="btn-primary" style="padding:10px 22px;font-size:13px">احجز استشارة</a>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="القائمة">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+  </div>
+</nav>
+
+<div class="mobile-nav" id="mobileMenu">
+  <a href="#hero">الرئيسية</a>
+  <a href="#about">من نحن</a>
+  <a href="#previous-works">أعمالنا السابقة</a>
+  <a href="#current-projects">مشاريعنا الحالية</a>
+  <a href="#contact">تواصل معنا</a>
+</div>
+
+
+<section id="hero">
+
+  <div class="hero-bg-img">
+    <img
+      src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=1920&q=85&auto=format&fit=crop"
+      alt="عقارات فاخرة مصر"
+      fetchpriority="high"
+    >
+  </div>
+
+  <div class="hero-overlay-layers"></div>
+  <div class="hero-noise"></div>
+
+  <canvas id="particles-canvas"></canvas>
+
+  <div class="hero-content">
+    <div class="hero-badge-pill">
+      <span class="dot"></span>
+      الشركة الرائدة في العقارات الفاخرة في مصر
+    </div>
+
+    <h1 class="hero-title">
+      <span class="white">نبني </span><span class="gold-text">أحلامك</span><br>
+      <span class="white">ونصنع </span><span class="gold-text">مستقبلك</span>
+    </h1>
+
+    <p class="hero-desc">
+      مجموعة آل حسن العقارية — رائدة في تطوير وتسويق العقارات الفاخرة في مصر
+      منذ أكثر من ٢٥ عامًا. نقدم أرقى المشاريع السكنية والتجارية بأعلى معايير الجودة
+      في القاهرة والإسكندرية والساحل الشمالي.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#current-projects" class="btn-primary">
+        استكشف مشاريعنا
+        <span style="font-size:12px">←</span>
+      </a>
+      <a href="#about" class="btn-ghost">تعرف علينا</a>
+    </div>
+  </div>
+
+  <div class="hero-scroll-line">
+    <div class="scroll-dot-wrap"><div class="scroll-dot"></div></div>
+    <span>اسحب للأسفل</span>
+  </div>
+
+  <div class="hero-stats-bar">
+    <div class="hero-stats-inner">
+      <div class="hstat">
+        <div class="num" data-hero-count="25">+٢٥</div>
+        <div class="lbl">عامًا من الخبرة</div>
+      </div>
+      <div class="hstat">
+        <div class="num" data-hero-count="120">+١٢٠</div>
+        <div class="lbl">مشروع منجز</div>
+      </div>
+      <div class="hstat">
+        <div class="num" data-hero-count="5000">+٥٠00</div>
+        <div class="lbl">عميل راضٍ</div>
+      </div>
+      <div class="hstat">
+        <div class="num" data-hero-count="8">+٨</div>
+        <div class="lbl">مدن مصرية</div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+
+<section id="about" class="section-pad">
+  <div class="container">
+
+    <div style="text-align:center;margin-bottom:60px">
+      <div class="label-badge">من نحن</div>
+      <h2 class="section-heading" style="color:var(--dark)">
+        قصة نجاح ممتدة <span class="gold" style="color:var(--gold-dark)">عبر العقود</span>
+      </h2>
+      <div class="divider-gold" style="background:linear-gradient(90deg,var(--gold-dark),var(--gold),var(--gold-dark))"></div>
+    </div>
+
+    <div class="about-grid">
+
+      <div class="about-text reveal-left">
+        <div class="overline">مجموعة آل حسن العقارية</div>
+        <h3 class="heading">
+          ثقتكم هي <span class="accent">أساس نجاحنا</span>
+        </h3>
+        <div style="width:50px;height:3px;background:linear-gradient(90deg,var(--gold-dark),var(--gold));border-radius:2px;margin:16px 0 22px"></div>
+
+        <p class="body-text">
+          تأسست مجموعة آل حسن العقارية عام ١٩٩٩ برؤية واضحة: تقديم حلول عقارية متكاملة
+          تجمع بين الفخامة والجودة والقيمة الحقيقية. على مدار أكثر من ربع قرن، أسسنا سمعة
+          راسخة قائمة على الشفافية والالتزام ورضا العملاء.
+        </p>
+        <p class="body-text">
+          نمتلك محفظة متنوعة من المشاريع السكنية والتجارية الفاخرة في أرقى أحياء القاهرة
+          والإسكندرية والمدن الساحلية، ونحرص دائمًا على توظيف أحدث التقنيات والتصاميم
+          المعمارية لتلبية تطلعات عملائنا الكرام.
+        </p>
+
+        <div class="values-grid">
+          <div class="val-card reveal delay-1">
+            <div class="val-icon">🛡️</div>
+            <h4>الجودة والأمان</h4>
+            <p>نلتزم بأعلى معايير البناء والجودة لضمان سلامة وراحة عملائنا</p>
+          </div>
+          <div class="val-card reveal delay-2">
+            <div class="val-icon">💡</div>
+            <h4>التميز والابتكار</h4>
+            <p>نسعى دائمًا لتقديم تصاميم مبتكرة تواكب أحدث الاتجاهات العالمية</p>
+          </div>
+          <div class="val-card reveal delay-3">
+            <div class="val-icon">📈</div>
+            <h4>القيمة الاستثمارية</h4>
+            <p>مشاريعنا تضمن عوائد استثمارية مرتفعة وقيمة متنامية على المدى البعيد</p>
+          </div>
+          <div class="val-card reveal delay-4">
+            <div class="val-icon">👥</div>
+            <h4>خدمة العملاء</h4>
+            <p>فريقنا المتخصص جاهز لمساعدتكم في كل خطوة من رحلتكم العقارية</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-visual reveal-right">
+        <div class="about-corner-tl"></div>
+        <div class="about-frame">
+          <img
+            src="https://images.unsplash.com/photo-1560185007-c5ca9d2c014d?w=700&q=85&auto=format&fit=crop"
+            alt="مجموعة آل حسن العقارية"
+            loading="lazy"
+          >
+        </div>
+        <div class="about-corner-br"></div>
+        <div class="exp-float">
+          <div class="big">+٢٥</div>
+          <div class="small">عامًا من الخبرة</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<div class="marquee-strip">
+  <div class="marquee-track">
+    <span class="marquee-item"><span class="dot">◆</span> القاهرة الجديدة</span>
+    <span class="marquee-item"><span class="dot">◆</span> الإسكندرية</span>
+    <span class="marquee-item"><span class="dot">◆</span> الساحل الشمالي</span>
+    <span class="marquee-item"><span class="dot">◆</span> الغردقة</span>
+    <span class="marquee-item"><span class="dot">◆</span> شرم الشيخ</span>
+    <span class="marquee-item"><span class="dot">◆</span> العاصمة الإدارية</span>
+    <span class="marquee-item"><span class="dot">◆</span> مدينة نصر</span>
+    <span class="marquee-item"><span class="dot">◆</span> الزمالك</span>
+    <span class="marquee-item"><span class="dot">◆</span> القاهرة الجديدة</span>
+    <span class="marquee-item"><span class="dot">◆</span> الإسكندرية</span>
+    <span class="marquee-item"><span class="dot">◆</span> الساحل الشمالي</span>
+    <span class="marquee-item"><span class="dot">◆</span> الغردقة</span>
+    <span class="marquee-item"><span class="dot">◆</span> شرم الشيخ</span>
+    <span class="marquee-item"><span class="dot">◆</span> العاصمة الإدارية</span>
+    <span class="marquee-item"><span class="dot">◆</span> مدينة نصر</span>
+    <span class="marquee-item"><span class="dot">◆</span> الزمالك</span>
+  </div>
+</div>
+
+
+<section id="previous-works" class="section-pad">
+  <div class="container">
+
+    <div class="works-header">
+      <div class="label-badge" style="justify-content:center">أعمالنا السابقة</div>
+      <h2 class="section-heading">مشاريع أضافت <span class="gold-text" style="color:var(--gold)">قيمة حقيقية</span></h2>
+      <div class="divider-gold"></div>
+      <p class="section-sub" style="color:var(--text-muted);margin-top:0">
+        نفخر بتاريخنا الحافل من المشاريع الناجحة التي غيّرت معالم المدن المصرية وحققت أعلى درجات رضا العملاء
+      </p>
+    </div>
+
+    <div class="works-layout reveal">
+
+      <div class="wcard wcard-big">
+        <img
+          src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=85&auto=format&fit=crop"
+          alt="برج الياسمين السكني"
+          loading="lazy"
+        >
+        <div class="wcard-overlay">
+          <div class="wyear">٢٠٢٢</div>
+          <div class="wtag wtag-res">سكني</div>
+          <div class="wname">برج الياسمين السكني</div>
+          <div class="wloc">📍 القاهرة، حي مدينة نصر</div>
+          <div class="wdetails">مجمع سكني فاخر يضم ١٢٠ وحدة بتصميم عصري وإطلالات بانورامية رائعة</div>
+          <div class="wview-btn">عرض التفاصيل ←</div>
+        </div>
+      </div>
+
+      <div class="right-col">
+        <div class="wcard wcard-sm">
+          <img
+            src="https://images.unsplash.com/photo-1515263487990-61b07816b324?w=700&q=80&auto=format&fit=crop"
+            alt="مجمع النيل التجاري"
+            loading="lazy"
+          >
+          <div class="wcard-overlay">
+            <div class="wyear">٢٠٢٣</div>
+            <div class="wtag wtag-com">تجاري</div>
+            <div class="wname">مجمع النيل التجاري</div>
+            <div class="wloc">📍 الإسكندرية، المنتزه</div>
+            <div class="wview-btn">عرض التفاصيل ←</div>
+          </div>
+        </div>
+        <div class="wcard wcard-sm">
+          <img
+            src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=700&q=80&auto=format&fit=crop"
+            alt="فيلات الساحل الذهبية"
+            loading="lazy"
+          >
+          <div class="wcard-overlay">
+            <div class="wyear">٢٠٢١</div>
+            <div class="wtag wtag-lux">فاخر</div>
+            <div class="wname">فيلات الساحل الذهبية</div>
+            <div class="wloc">📍 الساحل الشمالي، مرسى مطروح</div>
+            <div class="wview-btn">عرض التفاصيل ←</div>
+          </div>
+        </div>
+        <div class="wcard wcard-sm">
+          <img
+            src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=700&q=80&auto=format&fit=crop"
+            alt="بلازا الغروب"
+            loading="lazy"
+          >
+          <div class="wcard-overlay">
+            <div class="wyear">٢٠٢٠</div>
+            <div class="wtag wtag-mix">مختلط</div>
+            <div class="wname">بلازا الغروب</div>
+            <div class="wloc">📍 الغردقة، شارع الشيراتون</div>
+            <div class="wview-btn">عرض التفاصيل ←</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="show-all-wrap">
+      <button class="btn-outline-gold">عرض جميع المشاريع ←</button>
+    </div>
+
+  </div>
+</section>
+
+
+<div class="numbers-strip">
+  <div class="numbers-grid">
+    <div class="nstat reveal delay-1">
+      <div class="big"><span data-count="25" data-suffix="">+٢٥</span></div>
+      <div class="label">عامًا من الخبرة في السوق المصري</div>
+    </div>
+    <div class="nstat reveal delay-2">
+      <div class="big"><span data-count="120" data-suffix="">+١٢٠</span></div>
+      <div class="label">مشروع عقاري منجز بنجاح</div>
+    </div>
+    <div class="nstat reveal delay-3">
+      <div class="big"><span data-count="5000" data-suffix="">+٥٠٠٠</span></div>
+      <div class="label">عميل سعيد يثق بنا</div>
+    </div>
+    <div class="nstat reveal delay-4">
+      <div class="big"><span data-count="98" data-suffix="٪">٩٨٪</span></div>
+      <div class="label">نسبة رضا العملاء</div>
+    </div>
+  </div>
+</div>
+
+
+<section id="current-projects" class="section-pad">
+  <div class="container">
+
+    <div class="projects-header">
+      <div class="label-badge" style="justify-content:center">مشاريعنا الحالية</div>
+      <h2 class="section-heading">استثمر في <span class="gold-text" style="color:var(--gold)">مستقبلك اليوم</span></h2>
+      <div class="divider-gold"></div>
+      <p class="section-sub" style="color:var(--text-muted);margin-top:0">
+        مشاريع قيد التطوير تمثل فرصًا استثمارية ذهبية لا تفوت، مع ضمانات الجودة وعوائد مرتفعة
+      </p>
+      <div class="filter-tabs">
+        <button class="ftab active">الكل</button>
+        <button class="ftab">سكني</button>
+        <button class="ftab">تجاري</button>
+        <button class="ftab">ساحلي</button>
+        <button class="ftab">العاصمة الإدارية</button>
+      </div>
+    </div>
+
+    <div class="projects-grid">
+
+      <div class="pcard reveal delay-1">
+        <div class="pcard-img">
+          <img
+            src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=700&q=80&auto=format&fit=crop"
+            alt="أبراج الأفق الفاخرة"
+            loading="lazy"
+          >
+          <div class="pcard-img-overlay"></div>
+          <div class="pbadge pbadge-popular">⭐ الأكثر طلبًا</div>
+          <div class="pstatus">قيد الإنشاء</div>
+        </div>
+        <div class="pcard-body">
+          <div class="ptype">مشروع سكني متميز</div>
+          <div class="pname">أبراج الأفق الفاخرة</div>
+          <div class="pmeta">
+            <div class="pmeta-row"><span class="mi">📍</span><span>القاهرة الجديدة، التجمع الخامس</span></div>
+            <div class="pmeta-row"><span class="mi">📐</span><strong>المساحة:</strong><span>١٨٠ - ٤٢٠ م²</span></div>
+            <div class="pmeta-row"><span class="mi">💰</span><strong>من</strong><span>٢.٥ مليون جنيه</span></div>
+          </div>
+          <div class="ptags">
+            <span class="ptag">حمام سباحة</span>
+            <span class="ptag">صالة رياضة</span>
+            <span class="ptag">أمن ٢٤ ساعة</span>
+          </div>
+          <div class="pprogress">
+            <div class="pprogress-header">
+              <span class="ppct">65%</span>
+              <span class="pdelivery">تسليم: الربع الأول ٢٠٢٦</span>
+            </div>
+            <div class="pbar-bg"><div class="pbar-fill" data-pct="65"></div></div>
+          </div>
+          <div class="pcard-footer">
+            <button class="btn-invest-sm">استثمر الآن</button>
+            <button class="btn-more-sm">المزيد ←</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pcard reveal delay-2">
+        <div class="pcard-img">
+          <img
+            src="https://images.unsplash.com/photo-1613977257363-707ba9348227?w=700&q=80&auto=format&fit=crop"
+            alt="واحة النيل الراقية"
+            loading="lazy"
+          >
+          <div class="pcard-img-overlay"></div>
+          <div class="pbadge pbadge-limited">🔥 وحدات محدودة</div>
+          <div class="pstatus">مراحل متقدمة</div>
+        </div>
+        <div class="pcard-body">
+          <div class="ptype">مجمع فلل راقٍ</div>
+          <div class="pname">واحة النيل الراقية</div>
+          <div class="pmeta">
+            <div class="pmeta-row"><span class="mi">📍</span><span>الجيزة، حي الدقي</span></div>
+            <div class="pmeta-row"><span class="mi">📐</span><strong>المساحة:</strong><span>٣٥٠ - ٦٠٠ م²</span></div>
+            <div class="pmeta-row"><span class="mi">💰</span><strong>من</strong><span>٥ مليون جنيه</span></div>
+          </div>
+          <div class="ptags">
+            <span class="ptag">حديقة خاصة</span>
+            <span class="ptag">مواقف مظللة</span>
+            <span class="ptag">ملعب أطفال</span>
+          </div>
+          <div class="pprogress">
+            <div class="pprogress-header">
+              <span class="ppct">80%</span>
+              <span class="pdelivery">تسليم: الربع الثاني ٢٠٢٥</span>
+            </div>
+            <div class="pbar-bg"><div class="pbar-fill" data-pct="80"></div></div>
+          </div>
+          <div class="pcard-footer">
+            <button class="btn-invest-sm">استثمر الآن</button>
+            <button class="btn-more-sm">المزيد ←</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pcard reveal delay-3">
+        <div class="pcard-img">
+          <img
+            src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=700&q=80&auto=format&fit=crop"
+            alt="برج الأعمال الذهبي"
+            loading="lazy"
+          >
+          <div class="pcard-img-overlay"></div>
+          <div class="pbadge pbadge-invest">💼 فرصة استثمارية</div>
+          <div class="pstatus">في طور التصميم</div>
+        </div>
+        <div class="pcard-body">
+          <div class="ptype">مجمع تجاري متكامل</div>
+          <div class="pname">برج الأعمال الذهبي</div>
+          <div class="pmeta">
+            <div class="pmeta-row"><span class="mi">📍</span><span>الإسكندرية، المنطقة التجارية</span></div>
+            <div class="pmeta-row"><span class="mi">📐</span><strong>المساحة:</strong><span>٥٠ - ٢٥٠ م²</span></div>
+            <div class="pmeta-row"><span class="mi">💰</span><strong>من</strong><span>٨٥٠ ألف جنيه</span></div>
+          </div>
+          <div class="ptags">
+            <span class="ptag">مساحات مكتبية</span>
+            <span class="ptag">قاعات اجتماعات</span>
+            <span class="ptag">مطاعم وكافيه</span>
+          </div>
+          <div class="pprogress">
+            <div class="pprogress-header">
+              <span class="ppct">30%</span>
+              <span class="pdelivery">تسليم: الربع الثالث ٢٠٢٧</span>
+            </div>
+            <div class="pbar-bg"><div class="pbar-fill" data-pct="30"></div></div>
+          </div>
+          <div class="pcard-footer">
+            <button class="btn-invest-sm">استثمر الآن</button>
+            <button class="btn-more-sm">المزيد ←</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="cta-banner reveal">
+      <div>
+        <h3>هل تبحث عن فرصة استثمارية مخصصة؟</h3>
+        <p>فريقنا جاهز لتقديم استشارات مجانية واقتراح أفضل الخيارات التي تناسب ميزانيتك وأهدافك</p>
+      </div>
+      <a href="#contact" class="btn-primary">تحدث مع خبرائنا ←</a>
+    </div>
+
+  </div>
+</section>
+
+
+<section id="contact" class="section-pad">
+  <div class="container">
+
+    <div class="contact-header">
+      <div class="label-badge" style="justify-content:center">تواصل معنا</div>
+      <h2 class="section-heading">نحن هنا <span class="gold-text" style="color:var(--gold)">لمساعدتكم</span></h2>
+      <div class="divider-gold"></div>
+      <p class="section-sub" style="color:var(--text-muted);margin-top:0">
+        سواء كنت تبحث عن عقار للسكن أو الاستثمار، فريقنا المتخصص مستعد لتقديم أفضل المشورات
+      </p>
+    </div>
+
+    <div class="contact-layout">
+
+      <div class="cform-card reveal-left">
+        <h3>أرسل لنا رسالة</h3>
+        <p>املأ النموذج أدناه وسنتواصل معك في أقرب وقت ممكن</p>
+        <form id="contactForm" novalidate>
+          <div class="form-row-2">
+            <div class="fgroup">
+              <label>الاسم الكامل <span class="req">*</span></label>
+              <input type="text" placeholder="أدخل اسمك الكامل" required>
+            </div>
+            <div class="fgroup">
+              <label>رقم الجوال <span class="req">*</span></label>
+              <input type="tel" placeholder="01XXXXXXXXX" required>
+            </div>
+          </div>
+          <div class="fgroup">
+            <label>البريد الإلكتروني</label>
+            <input type="email" placeholder="example@email.com">
+          </div>
+          <div class="fgroup">
+            <label>الموضوع <span class="req">*</span></label>
+            <select required>
+              <option value="">اختر موضوع التواصل</option>
+              <option>استفسار عن مشروع سكني</option>
+              <option>استفسار عن مشروع تجاري</option>
+              <option>فرصة استثمارية</option>
+              <option>طلب معاينة</option>
+              <option>أخرى</option>
+            </select>
+          </div>
+          <div class="fgroup">
+            <label>رسالتك <span class="req">*</span></label>
+            <textarea placeholder="اكتب رسالتك هنا..." required></textarea>
+          </div>
+          <button type="submit" class="form-submit">✉ إرسال الرسالة</button>
+        </form>
+      </div>
+
+      <div class="cinfo-col reveal-right">
+
+        <div class="cinfo-card">
+          <div class="cinfo-icon">📞</div>
+          <div>
+            <h4>اتصل بنا</h4>
+            <div class="val">+20 2 1234 5678</div>
+            <small>السبت – الخميس، ٩ص – ٦م</small>
+          </div>
+        </div>
+
+        <div class="cinfo-card">
+          <div class="cinfo-icon">📱</div>
+          <div>
+            <h4>واتساب</h4>
+            <div class="val">+20 10 1234 5678</div>
+            <small>متاح طوال أيام الأسبوع</small>
+          </div>
+        </div>
+
+        <div class="cinfo-card">
+          <div class="cinfo-icon">✉️</div>
+          <div>
+            <h4>البريد الإلكتروني</h4>
+            <div class="val" style="font-size:13px">info@alhassan-eg.com</div>
+            <small>نرد خلال ٢٤ ساعة</small>
+          </div>
+        </div>
+
+        <div class="cinfo-card">
+          <div class="cinfo-icon">📍</div>
+          <div>
+            <h4>موقعنا</h4>
+            <div class="val" style="font-size:13px">القاهرة، مدينة نصر، بجوار سيتي ستارز</div>
+            <small>الطابق ١٢، مكتب ١٢-٠٣</small>
+          </div>
+        </div>
+
+        <div class="csocial">
+          <p>تابعونا على وسائل التواصل الاجتماعي</p>
+          <div class="socials">
+            <a href="#" class="si" title="يوتيوب">▶</a>
+            <a href="#" class="si" title="لينكدإن">in</a>
+            <a href="#" class="si" title="تويتر">𝕏</a>
+            <a href="#" class="si" title="إنستغرام">📷</a>
+            <a href="#" class="si" title="فيسبوك">f</a>
+          </div>
+        </div>
+
+        <div class="cmap">
+          <div class="cmap-pin">🗺️</div>
+          <h4>القاهرة، مدينة نصر</h4>
+          <p>اضغط لعرض الخريطة الكاملة</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-copy">
+      © ٢٠٢٥ <span class="g">مجموعة آل حسن العقارية</span> — جميع الحقوق محفوظة
+    </div>
+    <div class="footer-logo">
+      <a href="#hero" class="logo">
+        <div class="logo-emblem" style="width:36px;height:36px;font-size:12px">آح</div>
+        <div class="logo-words">
+          <div class="main" style="font-size:15px">آل حسن</div>
+          <div class="sub" style="font-size:10px">للعقارات — مصر</div>
+        </div>
+      </a>
+    </div>
+    <div class="footer-links">
+      <a href="#about">من نحن</a>
+      <a href="#current-projects">المشاريع</a>
+      <a href="#contact">تواصل معنا</a>
+    </div>
+  </div>
+</footer>
+
+<script src="./script.js"></script>
+</body>
+</html>
